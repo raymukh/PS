@@ -58,11 +58,12 @@ header {
 .nav-container {
   margin: 0 auto;
   max-width: var(--max-width);
-  padding: 0 1.5rem;
+  padding: 0 2rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 80px;
+  gap: 2rem;
 }
 
 .brand {
@@ -83,7 +84,8 @@ header {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: clamp(1.75rem, 2.5vw, 2.75rem);
+  margin-left: clamp(1.5rem, 3vw, 3rem);
 }
 
 .nav-link {
@@ -119,6 +121,10 @@ header {
 
 .nav-link.active {
   color: var(--accent);
+}
+
+.nav-links .nominate-link {
+  margin-left: clamp(0.75rem, 2vw, 2rem);
 }
 
 .nominate-link {
@@ -729,6 +735,22 @@ textarea {
 .contact-grid {
   display: grid;
   gap: 2rem;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.contact-list-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-list-item .stat-icon {
+  flex-shrink: 0;
 }
 
 .badge-pill {
