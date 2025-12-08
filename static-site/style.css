@@ -290,12 +290,13 @@ main {
 
 .hero {
   position: relative;
-  min-height: 90vh;
+  min-height: 92vh;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   overflow: hidden;
+  padding: clamp(5rem, 8vw, 7.5rem) clamp(1.5rem, 4vw, 3rem) clamp(5.5rem, 8vw, 7.5rem);
 }
 
 .hero img.hero-bg {
@@ -326,7 +327,7 @@ main {
   position: relative;
   z-index: 1;
   max-width: 960px;
-  padding: 2rem 1.5rem 4rem;
+  padding: 2.5rem 1.75rem 4.5rem;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -335,7 +336,7 @@ main {
 .hero-panel {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.93) 0%, rgba(255, 255, 255, 0.75) 70%);
   border-radius: var(--radius-lg);
-  padding: clamp(2.5rem, 5vw, 4rem);
+  padding: clamp(3rem, 5vw, 4.25rem);
   box-shadow: var(--shadow-xl);
   max-width: 720px;
   text-align: center;
@@ -511,6 +512,7 @@ main {
   justify-content: center;
   text-align: center;
   overflow: hidden;
+  padding: clamp(3.5rem, 6vw, 5.5rem) clamp(1.5rem, 4vw, 3rem) clamp(4.5rem, 7vw, 6rem);
 }
 
 .hero-small img.hero-bg {
@@ -753,14 +755,14 @@ textarea {
 .notes-grid,
 .contact-grid {
   display: grid;
-  gap: 2.5rem;
+  gap: clamp(2.75rem, 4vw, 3.75rem);
   align-items: start;
 }
 
 .contact-list {
   display: flex;
   flex-direction: column;
-  gap: 1.75rem;
+  gap: 2.2rem;
 }
 
 .contact-list-item {
