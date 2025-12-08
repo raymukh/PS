@@ -1,6 +1,6 @@
 :root {
   --nav-bg: #0f1f3d;
-  --nav-surface: rgba(255, 255, 255, 0.92);
+  --nav-surface: rgba(234, 242, 255, 0.92);
   --accent: #0a4a9b;
   --accent-rose: #ec4899;
   --accent-purple: #a855f7;
@@ -31,7 +31,7 @@ body {
   margin: 0;
   font-family: 'Poppins', 'Segoe UI', sans-serif;
   color: var(--text-dark);
-  background: linear-gradient(180deg, #f3f6fc 0%, #ffffff 45%, #fdf4f0 100%);
+  background: linear-gradient(180deg, #e8f1ff 0%, #e9f4ff 45%, #f2e8ff 100%);
   line-height: 1.6;
 }
 
@@ -58,12 +58,12 @@ header {
 .nav-container {
   margin: 0 auto;
   max-width: var(--max-width);
-  padding: 0 2rem;
+  padding: 0 2.75rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 80px;
-  gap: 2rem;
+  height: 88px;
+  gap: 2.5rem;
 }
 
 .brand {
@@ -84,8 +84,8 @@ header {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: clamp(1.75rem, 2.5vw, 2.75rem);
-  margin-left: clamp(1.5rem, 3vw, 3rem);
+  gap: clamp(2rem, 2.8vw, 3.1rem);
+  margin-left: clamp(2rem, 3vw, 3.5rem);
 }
 
 .nav-link {
@@ -186,7 +186,7 @@ main {
 }
 
 .section-light {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(232, 240, 255, 0.75) 100%);
+  background: linear-gradient(180deg, rgba(232, 241, 255, 0.92) 0%, rgba(240, 233, 255, 0.88) 100%);
 }
 
 .section-dark {
@@ -226,12 +226,12 @@ main {
 
 .card {
   position: relative;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.75) 100%);
+  background: linear-gradient(145deg, rgba(232, 241, 255, 0.95) 0%, rgba(242, 233, 255, 0.92) 100%);
   border-radius: var(--radius-lg);
-  padding: 2.5rem;
+  padding: 2.75rem;
   box-shadow: var(--shadow-sm);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-  border: 1px solid rgba(11, 42, 74, 0.08);
+  border: 1px solid rgba(10, 74, 155, 0.08);
 }
 
 .card:hover {
@@ -453,7 +453,7 @@ main {
   border-left: 6px solid transparent;
   background: linear-gradient(150deg, rgba(255, 255, 255, 0.9) 0%, rgba(240, 247, 255, 0.75) 100%);
   box-shadow: var(--shadow-sm);
-  border: 1px solid rgba(11, 42, 74, 0.08);
+  border: 1px solid rgba(10, 74, 155, 0.08);
   backdrop-filter: blur(8px);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -677,9 +677,9 @@ textarea {
 .info-card {
   background: linear-gradient(160deg, rgba(255, 255, 255, 0.94) 0%, rgba(233, 243, 255, 0.78) 100%);
   border-radius: var(--radius-lg);
-  padding: 2.5rem;
+  padding: 2.75rem;
   box-shadow: var(--shadow-md);
-  border: 1px solid rgba(11, 42, 74, 0.08);
+  border: 1px solid rgba(10, 74, 155, 0.08);
 }
 
 .info-card.highlight {
@@ -759,16 +759,20 @@ textarea {
   align-items: start;
 }
 
+.contact-grid .card {
+  padding: clamp(2.75rem, 4vw, 3.25rem);
+}
+
 .contact-list {
   display: flex;
   flex-direction: column;
-  gap: 2.2rem;
+  gap: 2.6rem;
 }
 
 .contact-list-item {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 1.25rem;
 }
 
 .contact-list-item .stat-icon {
@@ -811,7 +815,7 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  border: 1px solid rgba(11, 42, 74, 0.08);
+  border: 1px solid rgba(10, 74, 155, 0.08);
 }
 
 .story-card.featured {
